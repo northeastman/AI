@@ -1,7 +1,12 @@
 # 忽略系统自动生成的文件
 .DS_Store
 
+# 忽略所有目录层级中的 __pycache__ 目录
+__pycache__/ 
+
+# 忽略数据目录
 NLP_PROJECT/cache/
+NLP_PROJECT/pretrain_models/
 NLP_PROJECT/TextClassification/data/
 NLP_PROJECT/TextGeneration/data/
 NLP_PROJECT/SequenceLabeling/data/
