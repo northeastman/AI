@@ -9,4 +9,7 @@ print(x)
 x += 1
 
 print(x)
-    
+
+
+max(1,4,2,3,key=lambda x: -x)
+
